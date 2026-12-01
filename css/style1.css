@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+:root {
+    --azul-abisal: #022C38;
+    --azul-oceano: #00506C;
+    --azul-cian: #4E9DBE;
+    --azul-hielo: #AFC9D9;
+    --gris-azulado: #A2BCC6;
+    --blanco: #FFFFFF;
+    --fondo-pagina-oscu: #01062C;
+    --fuente-titulos:'Playfair Display SC', serif;
+    --fuente-principal:'Lato', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+body {
+    background-color: var(--fondo-pagina-oscu);
+    color: #caf0f8;
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-principal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulos);
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: clamp(1.6rem, 4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(1.3rem, 3.2vw, 2.2rem);
+}
+
+h3 {
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+}
+
+h4 {
+    font-size: clamp(1rem, 2.2vw, 1.2rem);
+}
+
+p {
+    font-family: var(--fuente-principal);
+    font-size: clamp(0.88rem, 1.8vw, 1.05rem);
+    line-height: 1.6;
+}
+
+.barra-navegacion {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: #010b22;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--azul-cian);
+    box-shadow: 0 6px 10px rgba(0, 80, 108, 0.4);
+}
+
+.contenedor-navegacion {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.8rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.nombre-sitio {
+    color: var(--azul-hielo);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 750;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.lista-menu {
+    list-style: none z;
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 1.5vw, 15px);
+    margin: 0;
+    padding: 0;
+}
+
+.enlace-navegacion {
+    color: var(--azul-hielo);
+    text-decoration: none;
+    font-size: clamp(0.82rem, 1.2vw, 1rem);
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: block;
+    white-space: nowrap;
+}
+
+.enlace-navegacion:hover, 
+.enlace-navegacion[aria-current="page"] {
+    background-color: var(--azul-oceano);
+    color: var(--blanco);
+    border-bottom: 2px solid var(--azul-cian);
+    cursor: pointer;
+}
+
+.boton-abrir-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--azul-hielo);
+    font-size: 1.8rem;
+    cursor: pointer;
+    padding: 0 0.5rem;
+}
+
+.fondo-inicio {
+    background-image: linear-gradient(#060711aa, #070b3eaa), url("../img/oceano.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    color: var(--blanco);
+    padding-top: 90px;
+    padding-bottom: 2rem;
+}
+
+.titulo-2columnas {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(1rem, 3vw, 2.5rem);
+    padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.titulo1 {
+    flex: 1 1 300px;
+}
+
+.titulo1 h1 {
+
+    color: var(--azul-hielo);
+    margin-bottom: 0.8rem;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+
+
+.titulo1 p {
+    font-size: clamp(0.95rem, 1.8vw, 1.3rem);
+    color: var(--gris-azulado);
+    font-style: italic;
+}
+
+.titulo-texto {
+    flex: 1 1 300px;
+    backdrop-filter: blur(8px);
+    background: rgba(1, 11, 34, 0.55);
+    padding: clamp(1.2rem, 2.5vw, 2rem);
+    border-radius: 12px;
+    border: 1px solid rgba(78, 157, 190, 0.25);
+}
+
+.titulo-texto h2 {
+
+    color: var(--blanco);
+    margin-bottom: 0.8rem;
+}
+
+.titulo-texto p {
+
+    color: #E2F1F5;
+    margin-bottom: 0.8rem;
+}
+
+.seccion-impacto, .sec-queh, .sec-proyectos, .sec-ayudar, .sec-testimonios {
+    padding: clamp(2rem, 5vw, 4rem) 1rem;
+}
+
+.seccion-impacto { 
+    background-color: #FFFFFF; 
+}
+
+.sec-queh { 
+    background-color: #FFFFFF; 
+}
+
+.titulo-impacto, .titulo-proyectos, .titulo-ayudar, .titulo-testimonios {
+    text-align: center;
+    color: var(--azul-abisal);
+
+    font-weight: 700;
+    margin-bottom: clamp(1.5rem, 3.5vw, 2.5rem);
+    position: relative;
+}
+
+.titulo-impacto::after, .titulo-proyectos::after, .titulo-ayudar::after, .titulo-testimonios::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: var(--azul-cian);
+    margin: 0.4rem auto 0 auto;
+    border-radius: 2px;
+}
+
+.tarjeta-cifra {
+    background-color: #F4F8FA;
+    border: 1px solid var(--azul-hielo);
+    border-top: 4px solid var(--azul-oceano);
+    padding: clamp(1.2rem, 2.5vw, 2rem) clamp(1rem, 2vw, 1.5rem);
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+}
+
+
+.numero-cifra {
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--azul-oceano);
+    margin-bottom: 0.5rem;
+}
+
+.texto-cifra {
+    color: black;
+}
+.qhacemos p {
+    color: #000000 !important;
+    margin-bottom: 0.8rem;
+}
+.contenido-ayudar p {
+    color: #000000 !important; /* Cambia el color del texto a negro */
+    margin-bottom: 0.8rem;
+}
+
+
+
+.qhacemos {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #F8FCFD;
+    border-left: 5px solid var(--azul-cian);
+    padding: clamp(1.2rem, 3vw, 2.5rem);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(2, 44, 56, 0.05);
+}
+
+.qhacemos h2 {
+    color: var(--azul-abisal);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.qhacemos p {
+    color: var(--texto-oscuro);
+    margin-bottom: 0.8rem;
+}
+
+
+
+
+
+.sec-especies {
+    background-image: url('../img/oceano.webp'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+
+    padding: 0;
+
+}
+
+.cont-especies {
+    background: rgba(1, 6, 44, 0.85);
+    width: 100%;
+    padding: clamp(2.5rem, 5vw, 4rem) 1rem;
+}
+
+.titulo-especies {
+    text-align: center;
+    color: var(--azul-hielo) !important;
+
+    font-weight: 700;
+}
+
+
+
+
+.p-especies {
+
+    text-align: center;
+    color: var(--gris-azulado);
+    margin-bottom: 1.5rem;
+}
+
+.tarjeta-especie {
+    border: 1px solid #012A4F;
+    background: rgba(1, 11, 34, 0.7);
+    border-radius: 12px;
+    padding: clamp(1.2rem, 2.5vw, 2rem) clamp(1rem, 2vw, 1.5rem);
+    height: 100%;
+}
+
+
+
+
+.tarjeta-especie h3 {
+    color: var(--azul-cian) !important;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    border-bottom: 2px solid rgba(78, 157, 190, 0.3);
+    padding-bottom: 0.4rem;
+}
+
+.tarjeta-especie p {
+    color: #E2F1F5 !important;
+    margin: 0;
+}
+
+
+
+
+
+.sec-proyectos {
+    background-color: #FFFFFF !important;
+
+}
+
+.tarjeta-proyecto {
+    color: #A2BCC6;
+    background-color: #012A4F;
+    padding: clamp(1.2rem, 2.5vw, 2rem) clamp(1rem, 2vw, 1.5rem);
+    border-radius: 12px;
+    height: 100%;
+}
+
+.tarjeta-proyecto h3 {
+    color: var(--azul-cian);
+
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.tarjeta-proyecto p {
+    color: var(--fondo-pagina);
+
+    margin: 0;
+}
+
+
+
+
+
+.sec-ayudar {
+    background-color: #FFFFFF;
+
+    border-top: 1px solid #E2E8F0;
+}
+
+
+
+.contenido-ayudar {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #F8FCFD;
+    padding: clamp(1.2rem, 3vw, 2.5rem);
+    border-radius: 1rem;
+}
+
+
+
+
+
+
+
+.contenido-ayudar p {
+    color: var(--texto-oscuro);
+    margin-bottom: 0.8rem;
+}
+
+
+
+
+
+.sec-testimonios {
+    background-color: #F4F8FA;
+
+}
+
+.tarjeta-testimonio {
+    background-color: #FFFFFF;
+    border: 1px solid var(--azul-hielo);
+    padding: clamp(1.2rem, 2.5vw, 2.2rem) clamp(1rem, 2vw, 2rem);
+    border-radius: 12px;
+    height: 100%;
+
+
+}
+
+.texto-testimonio {
+    color: #2D3748;
+
+    font-style: italic;
+    margin-bottom: 1.2rem;
+}
+
+.autor-testimonio {
+    color: var(--azul-oceano);
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    font-weight: 700;
+    margin: 0;
+}
+
+
+
+
+
+
+.pie-pag {
+    background-color: var(--fondo-pagina-oscu);
+    color: #FFFFFF;
+    padding: clamp(2rem, 4vw, 3rem) 1rem;
+    text-align: center;
+}
+
+.tex1 {
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    font-weight: 700;
+    color: var(--azul-hielo);
+    margin-bottom: 0.4rem;
+}
+
+.tex2 {
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+    color: var(--gris-azulado);
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .boton-abrir-menu {
+        display: block;
+    }
+
+    .contenedor-menu-navegacion {
+        display: none;
+        width: 100%;
+        background-color: #010b22;
+        padding: 1rem 0;
+        border-top: 1px solid rgba(78, 157, 190, 0.3);
+    }
+
+    .contenedor-menu-navegacion.activo {
+        display: block;
+    }
+
+    .lista-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .enlace-navegacion {
+        width: 100%;
+        text-align: center;
+        padding: 0.6rem 1rem;
+    }
+
+    .fondo-inicio {
+        min-height: auto;
+        padding-top: 85px;
+    }
+}
+
+@media (max-width: 375px) {
+    .contenedor-navegacion {
+        padding: 0.5rem;
+    }
+
+    .nombre-sitio {
+        font-size: 1.05rem;
+    }
+
+    .titulo-2columnas {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    .qhacemos, .contenido-ayudar, .tarjeta-testimonio, .tarjeta-cifra, .tarjeta-especie, .tarjeta-proyecto {
+        padding: 1rem 0.8rem;
+    }
+}
